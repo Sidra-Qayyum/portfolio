@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Video Editing Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #DCE7F1;
+        font-family: 'Poppins', sans-serif;
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+
+    .video-header {
+        text-align: center;
+        padding: 70px 20px 40px;
+    }
+
+    .video-header h1 {
+        font-size: clamp(35px, 6vw, 65px);
+        font-weight: 800;
+        color: #294B68;
+        margin-bottom: 15px;
+    }
+
+    .video-header p {
+        color: #52677B;
+        font-size: 16px;
+        max-width: 650px;
+        margin: auto;
+        line-height: 1.8;
+    }
+
+    .header-line {
+        width: 80px;
+        height: 4px;
+        background: #527797;
+        border-radius: 10px;
+        margin: 20px auto;
+    }
+
+    /* VIDEO SECTION */
+
+    .video-section {
+        width: 85%;
+        max-width: 1200px;
+        margin: 30px auto 80px;
+    }
+
+   
+/* VIDEO GRID */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* VIDEO CARD */
+
+.video-card {
+    background: linear-gradient(145deg, #F1F6FB, #D2E0ED);
+    border: 1px solid #B5C9DC;
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(24, 52, 79, 0.10);
+    transition: 0.4s ease;
+    overflow: hidden;
+}
+
+.video-card:hover {
+    transform: translateY(-8px);
+}
+
+/* VERTICAL VIDEO */
+
+.video-card video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    background: #18344F;
+    border-radius: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .video-card {
+        padding: 8px;
+    }
+
+    .video-info h3 {
+        font-size: 14px;
+    }
+
+    .video-info p {
+        font-size: 11px;
+    }
+}
+
+  
+    /* VIDEO */
+
+    .video-card video {
+        width: 100%;
+       
+        display: block;
+        object-fit: cover;
+        border-radius: 12px;
+        background: #18344F;
+    }
+
+    /* VIDEO INFORMATION */
+
+    .video-info {
+        padding: 15px 5px 5px;
+    }
+
+    .video-info h3 {
+        font-size: 20px;
+        color: #18344F;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .video-info p {
+        font-size: 14px;
+        color: #52677B;
+        line-height: 1.7;
+        margin-bottom: 12px;
+    }
+
+    .video-tag {
+        display: inline-block;
+        padding: 7px 13px;
+        background: #DCE7F1;
+        color: #294B68;
+        border: 1px solid #B5C9DC;
+        border-radius: 7px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    /* BACK BUTTON */
+
+    .back-btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background: #294B68;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        margin-top: 30px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background: #18344F;
+        color: white;
+        transform: translateY(-3px);
+    }
+
+    /* FOOTER */
+
+    .video-footer {
+        text-align: center;
+        padding: 25px;
+        background: #294B68;
+        color: white;
+        font-size: 14px;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 768px) {
+
+        .video-section {
+            width: 92%;
+        }
+
+        .video-grid {
+            gap: 18px;
+        }
+
+        .video-info h3 {
+            font-size: 17px;
+        }
+
+        .video-info p {
+            font-size: 13px;
+        }
+
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 576px) {
+
+        .video-header {
+            padding: 50px 15px 25px;
+        }
+
+        .video-header p {
+            font-size: 13px;
+        }
+
+        .video-section {
+            width: 90%;
+            margin-top: 15px;
+        }
+
+        .video-grid {
+            grid-template-columns: 1fr;
+            gap: 22px;
+        }
+
+        .video-card {
+            padding: 12px;
+        }
+
+        .video-info h3 {
+            font-size: 18px;
+        }
+
+        .video-info p {
+            font-size: 13px;
+        }
+
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="video-header">
+
+        <h1>My Video Editing</h1>
+
+        <div class="header-line"></div>
+
+        <p>
+            Explore my creative video editing projects.
+            From engaging social media reels to cinematic edits,
+            I transform ideas into visual stories.
+        </p>
+
+       
+
+    </header>
+
+
+    <!-- VIDEO GALLERY -->
+
+    <section class="video-section">
+
+        <div class="video-grid">
+
+            <!-- VIDEO 1 -->
+
+            <div class="video-card">
+
+                <video controls preload="metadata" playsinline>
+                    <source src="smr.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="video-info">
+
+                    <h3>Social Media Reel</h3>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 2 -->
+
+            <div class="video-card">
+
+                <video controls preload="metadata" playsinline>
+                    <source src="pr.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="video-info">
+
+                    <h3>Promotional Video</h3>
+
+                   
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 3 -->
+
+            <div class="video-card">
+
+                <video controls preload="metadata" playsinline>
+                    <source src="cm.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="video-info">
+
+                    <h3>commertial video</h3>
+
+                    
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 4 -->
+
+            <div class="video-card">
+
+                <video controls preload="metadata" playsinline>
+                    <source src="ccm.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="video-info">
+
+                    <h3>commertial video</h3>
+
+                   
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 5 -->
+
+        
+
+        </div>
+<center>
+         <a href="index.html" class="back-btn ">
+             Back to Home
+        </a>
+</center>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="video-footer">
+
+        © 2026 Sidra Qayyum | Video Editing Portfolio
+
+    </footer>
+
+</body>
+</html>
