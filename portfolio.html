@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sidra qayyum</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+		  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
+		  
+<style>
+
+/* ===================================
+   GLOBAL RESPONSIVE SETTINGS
+=================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+ .video-footer {
+        text-align: center;
+        padding: 25px;
+        background: #294B68;
+        color: white;
+        font-size: 14px;
+    }
+
+body {
+    background-color: #DCE7F1;
+}
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.hero1 {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    overflow: hidden;
+    text-align: center;
+    padding: 1px 5%;
+}
+
+/* Main Portfolio Heading */
+
+.logo-text {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(38px, 9vw, 120px);
+    font-weight: 900;
+    letter-spacing: clamp(1px, 1vw, 8px);
+    color: white;
+}
+
+/* Gradient Text */
+
+.hero {
+    background: linear-gradient(
+        90deg,
+        #1E3A56,
+        #345B7D,
+        #24496B,
+        #527797,
+        #18344F
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Hero Heading */
+
+.hero1 .logo-text {
+    margin-top: 15% !important;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-heading {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: clamp(17px, 3vw, 32px);
+    line-height: 1.5;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-subtitle {
+    width: 90%;
+    max-width: 800px;
+    margin: 15px auto;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: clamp(10px, 1.5vw, 18px);
+    letter-spacing: -1px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ===================================
+   PROFILE PICTURE
+=================================== */
+
+.my-pic {
+    position: fixed;
+    bottom: 0;
+    left: 90%;
+
+    transform: translate(-50%, 100%);
+
+    width: clamp(180px, 35vw, 450px);
+    max-width: 100%;
+    max-height: 85vh;
+    height: auto;
+
+    object-fit: contain;
+    object-position: bottom;
+
+    z-index: 1;
+
+    animation: pictureMove 2s ease-in-out forwards;
+}
+
+/* Picture Animation */
+
+@keyframes pictureMove {
+    0% {
+        transform: translate(-50%, 100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+/* ===================================
+   REVEAL ANIMATION
+=================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(70px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===================================
+   ABOUT ME SECTION
+=================================== */
+
+.about-section {
+    width: 100%;
+    padding: 130px 8% 80px;
+}
+
+/* About Title */
+
+.about-title {
+    font-size: clamp(35px, 6vw, 70px);
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: 0 0 20px 0;
+}
+
+/* About Subtitle */
+
+.about-heading {
+    color: #18344F;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: 700;
+    margin: 0;
+}
+
+/* About Description */
+
+.about-description {
+    width: 100%;
+    max-width: 800px;
+    color: #52677B;
+    font-size: clamp(13px, 1.5vw, 17px);
+    font-weight: 400;
+    line-height: 1.9;
+    margin: 20px 0 80px;
+}
+
+/* Divider */
+
+.about-divider {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+    border: 1px solid #294B68;
+    opacity: 0.5;
+}
+
+/* ===================================
+   TABLET RESPONSIVE
+=================================== */
+
+@media (max-width: 992px) {
+
+    .hero1 {
+        min-height: 600px;
+    }
+
+    .hero1 .logo-text {
+        margin-top: 18% !important;
+    }
+
+    .my-pic {
+        left: 90%;
+        bottom: 0;
+        width: clamp(200px, 45vw, 380px);
+        max-height: 75vh;
+    }
+
+    .about-section {
+        padding: 100px 7% 60px;
+    }
+
+}
+
+/* ===================================
+   MOBILE RESPONSIVE
+=================================== */
+
+@media (max-width: 768px) {
+
+    .hero1 {
+        min-height: 550px;
+        padding: 1px 15px;
+    }
+
+    .hero1 .logo-text {
+        font-size: clamp(40px, 9vw, 60px);
+        margin-top: 20% !important;
+        letter-spacing: 2px;
+    }
+
+    .hero-heading {
+        width: 95%;
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .hero-subtitle {
+        width: 100%;
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    /* Picture position remains unchanged */
+
+    .my-pic {
+        left: 90%;
+        bottom: 0;
+        width: clamp(180px, 48vw, 330px);
+        max-height: 65vh;
+    }
+
+    /* About Section */
+
+    .about-section {
+        padding: 90px 6% 50px;
+    }
+
+    .about-title {
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+
+    .about-heading {
+        font-size: 22px;
+    }
+
+    .about-description {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 50px;
+    }
+
+    .about-divider {
+        width: 90%;
+    }
+
+}
+
+/* ===================================
+   SMALL MOBILE RESPONSIVE
+=================================== */
+
+@media (max-width: 480px) {
+
+    .hero1 {
+        min-height: 480px;
+        padding: 1px 12px;
+    }
+
+    .hero1 .logo-text {
+        font-size: 38px;
+        margin-top: 22% !important;
+        letter-spacing: 1px;
+    }
+
+    .hero-heading {
+        font-size: 16px;
+        line-height: 1.6;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    /* Responsive Picture */
+
+    .my-pic {
+        left: 90%;
+        bottom: 0;
+        width: clamp(160px, 45vw, 230px);
+        max-height: 55vh;
+    }
+
+    /* About */
+
+    .about-section {
+        padding: 75px 5% 40px;
+    }
+
+    .about-title {
+        font-size: 33px;
+        margin-bottom: 12px;
+    }
+
+    .about-heading {
+        font-size: 20px;
+    }
+
+    .about-description {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-top: 15px;
+        margin-bottom: 35px;
+    }
+
+    .about-divider {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+}
+
+/* ===================================
+   EXTRA SMALL DEVICES
+=================================== */
+
+@media (max-width: 350px) {
+
+    .hero1 {
+        min-height: 430px;
+    }
+
+    .hero1 .logo-text {
+        font-size: 32px;
+    }
+
+    .hero-heading {
+        font-size: 14px;
+    }
+
+    .hero-subtitle {
+        font-size: 8px;
+    }
+
+    .my-pic {
+        width: 160px;
+    }
+
+    .about-title {
+        font-size: 29px;
+    }
+
+    .about-heading {
+        font-size: 18px;
+    }
+
+    .about-description {
+        font-size: 12px;
+    }
+
+}
+
+.education-section {
+    padding: 100px 10%;
+  
+}
+
+.education-title {
+    text-align: center;
+    font-size: 45px;
+
+    margin-bottom: 70px;
+    font-weight: 700;
+}
+
+.education-title span {
+    color: #294B68;
+}
+
+/* Timeline */
+
+.timeline {
+    position: relative;
+    max-width: 750px;
+    margin: auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: #294B68;
+}
+
+/* Timeline items */
+
+.timeline-item {
+    position: relative;
+    padding-left: 45px;
+    margin-bottom: 50px;
+}
+
+/* Timeline dot */
+
+.timeline-dot {
+    position: absolute;
+    left: -9px;
+    top: 25px;
+    width: 20px;
+    height: 20px;
+    background: #294B68;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #294B68;
+}
+
+/* Education card */
+
+.education-card {
+    background: #294B68;
+    padding: 30px;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateX(10px);
+    border-color: #294B68;
+    box-shadow: 0 0 20px #a855f733;
+}
+
+.education-card .year {
+    color: #294B68;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.education-card h3 {
+    color: white;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.education-card h5 {
+    color: #aaa;
+    margin-top: 8px;
+}
+
+.education-card p {
+    color: #888;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+.logo-text {
+    font-family: 'Syne', sans-serif;
+  font-size: 120px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: white;}
+	
+.hero {
+    background: linear-gradient(
+        90deg,
+        #1E3A56,
+        #345B7D,
+        #24496B,
+        #527797,
+        #18344F
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.title{
+   font-family: 'Poppins', sans-serif;
+font-weight: 800;
+
+letter-spacing: -1px;
+}
+
+.ml{
+margin-left:20%;
+margin-right:20%;
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(70px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dela1 {
+    transition-delay: 0.2s;
+}
+
+.dela2 {
+    transition-delay: 0.4s;
+}
+.dela2 {
+    transition-delay: 0.6s;
+}
+@keyframes pictureMove {
+    0% {
+        transform: translate(-50%, 100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(80px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+.skills-section {
+    padding: 90px 8%;
+    background: #DCE7F1;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.sub-title {
+    color: #527797;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    color: #18344F;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    background: linear-gradient(90deg, #18344F, #527797);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-heading p {
+    color: #52677B;
+}
+
+.skills-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-box {
+    background: linear-gradient(145deg, #F1F6FB, #D2E0ED);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #B5C9DC;
+    box-shadow: 0 8px 25px rgba(24, 52, 79, 0.08);
+    transition: 0.4s;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(24, 52, 79, 0.16);
+}
+
+.skill-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.skill-icon {
+    width: 55px;
+    height: 55px;
+    background: #DCE7F1;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+}
+
+.skill-heading h3 {
+    color: #18344F;
+    font-size: 23px;
+    margin: 0;
+}
+
+.skill-heading span {
+    color: #527797;
+    font-size: 13px;
+}
+
+.skill-item {
+    margin-bottom: 25px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #24496B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.skill-line {
+    height: 9px;
+    background: #B9CCDD;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #18344F, #7399BC);
+    animation: fillBar 1.5s ease forwards;
+}
+
+.canva { width: 85%; }
+.logo { width: 75%; }
+.capcut { width: 90%; }
+.filmora { width: 80%; }
+
+@keyframes fillBar {
+    from { width: 0; }
+}
+
+.skill-tags,
+.creative-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.skill-tags span,
+.creative-tags span {
+    background: #DCE7F1;
+    color: #294B68;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    border: 1px solid #B5C9DC;
+    transition: 0.3s;
+}
+
+.skill-tags span:hover,
+.creative-tags span:hover {
+    background: #294B68;
+    color: white;
+    transform: scale(1.05);
+}
+
+.creative-box {
+    grid-column: 1 / -1;
+}
+
+.creative-tags span {
+    padding: 13px 18px;
+    font-size: 14px;
+}
+
+.skills-section {
+    width: 80%;
+    padding: 90px 5%;
+    box-sizing: border-box;
+}
+
+.skills-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.skill-box {
+    min-width: 0;
+}
+
+/* Creative skills full width */
+.creative-box {
+    grid-column: 1 / -1;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .skills-section {
+        width: 100%;
+        padding: 50px 5%;
+    }
+
+    .skills-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .creative-box {
+        grid-column: auto;
+    }
+}
+
+
+.skills-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.creative-box,
+.experience-box {
+    grid-column: auto;
+    min-height: 220px;
+}
+
+.creative-tags {
+    gap: 8px;
+}
+
+.creative-tags span {
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+.experience-box {
+    background: linear-gradient(
+        145deg,
+        #F1F6FB,
+        #D2E0ED
+    );
+}
+
+.exp-year {
+    font-size: 48px;
+    color: #294B68;
+    margin: 15px 0 0;
+}
+
+.experience-box h4 {
+    color: #345B7D;
+    margin: 0 0 8px;
+}
+
+.experience-box p {
+    color: #527797;
+}
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.experience-tags span {
+    background: #DCE7F1;
+    color: #294B68;
+    border: 1px solid #B5C9DC;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+@media(max-width: 768px) {
+    .skills-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.portfolio-section {
+    width: 80%;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Left Side Boxes */
+.gallery {
+    width: 65%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Individual Box */
+.work-card {
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.work-card:hover {
+    transform: translateY(-6px);
+}
+
+.work-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.work-card h3 {
+    font-size: 17px;
+    color: #222;
+    margin: 10px 0;
+}
+
+.work-card span {
+    color: #007bff;
+    font-size: 14px;
+}
+
+/* Right Side Picture */
+.profile-picture {
+    width: 35%;
+}
+
+.profile-picture img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .portfolio-section {
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .gallery {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .profile-picture {
+        width: 80%;
+    }
+}
+
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+   
+    border-radius: 15px;
+    margin: 40px auto;
+    width: 80%;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #222;
+}
+
+.contact-info {
+    margin: 25px 0;
+    line-height: 2;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #128C7E;
+}
+
+
+</style>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+			
+			
+			
+
+<!-- HERO SECTION -->
+
+<div class="hero1">
+
+    <h1 class="text-center hero logo-text reveal">
+        PORTFOLIO
+    </h1>
+
+    <h2 class="text-center reveal hero-heading">
+        Turning ideas into
+        visuals and stories into experiences
+    </h2>
+
+    <h5 class="text-secondary text-center mt-3 reveal hero-subtitle">
+        GRAPHIC DESIGNER | VIDEO EDITOR | CREATIVE ARTIST
+    </h5>
+
+    <img src="1.png" class="my-pic reveal" alt="My Picture">
+
+</div>
+
+
+<!-- ABOUT ME SECTION -->
+
+<section class="about-section">
+
+    <h1 class="hero logo-text reveal about-title">
+        ABOUT ME
+    </h1>
+
+    <h2 class="reveal about-heading">
+        I am a Creative Designer
+    </h2>
+
+    <h5 class="text-secondary fw-normal mt-3 reveal about-description">
+        I'm a Graphic Designer and Video Editor passionate about
+        creating unique visual experiences. I enjoy exploring new
+        ideas, experimenting with creative concepts, and transforming
+        ordinary visuals into something extraordinary.
+    </h5>
+
+</section>
+
+<hr class="about-divider">
+
+
+<section class="education-section">
+
+    <h1 class="education-title reveal">
+        My <span>Education</span>
+    </h1>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal dela1">
+    <div class="timeline-dot"></div>
+
+    <div class="education-card">
+
+        <span >2024 - Present |</span>
+
+        <span class="study-status">
+            Currently Studying
+        </span>
+
+        <h3>Bachelor's Degree</h3>
+
+        <h5>Khwaja Fareed University of Engineering and Information Technology </h5>
+
+        <p>
+            Currently pursuing my graduation in Computer Science and
+            enhancing my knowledge, creativity and
+            professional skills.
+        </p>
+
+    </div>
+</div>
+
+        <div class="timeline-item reveal dela2">
+            <div class="timeline-dot"></div>
+
+            <div class="education-card">
+                <span>2022 - 2024</span>
+                <h3>Intermediate</h3>
+                <h5>Concordia college</h5>
+                <p>
+                    Completed my intermediate education
+                    and developed my interest in creativity
+                    and digital design.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="timeline-item reveal dela3">
+            <div class="timeline-dot"></div>
+
+            <div class="education-card">
+                <span>2020 - 2022</span>
+                <h3>Matriculation</h3>
+                <h5>Govt. Girls Cannal H/S School</h5>
+                <p>
+                    Completed my basic education and
+                    started exploring creative skills.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="skills-section" id="skills">
+
+    <div class="section-heading">
+        <span class="sub-title">WHAT I CAN DO</span>
+        <h2>My <span>Creative Skills</span></h2>
+        <p>Creativity meets technology to bring ideas to life.</p>
+    </div>
+
+    <div class="skills-wrapper">
+
+        <!-- Graphic Design -->
+        <div class="skill-box">
+            <div class="skill-heading">
+                <div class="skill-icon">🎨</div>
+                <div>
+                    <h3>Graphic Design</h3>
+                    <span>Design & Branding</span>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>Canva</span>
+                    <span>Creative Design</span>
+                </div>
+                <div class="skill-line">
+                    <div class="progress canva"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>Logo Design</span>
+                    <span>Brand Identity</span>
+                </div>
+                <div class="skill-line">
+                    <div class="progress logo"></div>
+                </div>
+            </div>
+
+            <div class="skill-tags">
+                <span>Social Media Posts</span>
+                <span>Creative Graphics</span>
+                <span>Typography</span>
+            </div>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="skill-box">
+            <div class="skill-heading">
+                <div class="skill-icon">🎬</div>
+                <div>
+                    <h3>Video Editing</h3>
+                    <span>Editing & Production</span>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>CapCut</span>
+                    <span>Video Editing</span>
+                </div>
+                <div class="skill-line">
+                    <div class="progress capcut"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>Filmora</span>
+                    <span>Video Production</span>
+                </div>
+                <div class="skill-line">
+                    <div class="progress filmora"></div>
+                </div>
+            </div>
+
+            <div class="skill-tags">
+                <span>Reels Editing</span>
+                <span>Shorts Editing</span>
+                <span>Transitions</span>
+                <span>Video Effects</span>
+            </div>
+        </div>
+
+        
+<!-- Creative Skills -->
+<div class="skill-box creative-box">
+    <div class="skill-heading">
+        <div class="skill-icon">💡</div>
+        <div>
+            <h3>Creative Skills</h3>
+            <span>My Personal Strengths</span>
+        </div>
+    </div>
+
+    <div class="creative-tags">
+        <span>✨ Creativity</span>
+        <span>🎯 Attention to Detail</span>
+        <span>🎥 Visual Storytelling</span>
+        <span>🧠 Creative Thinking</span>
+        <span>⏰ Time Management</span>
+    </div>
+</div>
+
+<!-- Experience -->
+<div class="skill-box experience-box">
+    <div class="skill-heading">
+        <div class="skill-icon">💼</div>
+        <div>
+            <h3>Experience</h3>
+            <span>Professional Journey</span>
+        </div>
+    </div>
+
+    <h2 class="exp-year">01+</h2>
+    <h4>Year of Experience</h4>
+
+    <p>
+        Social Media Manager
+    </p>
+
+    <div class="experience-tags">
+        <span>Content Management</span>
+        <span>Social Media</span>
+        <span>Content Creation</span>
+    </div>
+</div>
+
+
+        
+
+    </div>
+</section>
+
+<h2 class="hero fs-2 title" style="margin-left: 25%;">MY PROJECTS</h2>
+
+<section class="portfolio-section">
+
+
+    <div class="gallery active-gallery" id="posts">
+
+        <a href="posts.html" class="work-card">
+            <img src="2.jpg" alt="Social Media Posts">
+            <h3>Social Media Posts</h3>
+            <span>View All Posts </span>
+        </a>
+
+        <a href="certificates.html" class="work-card">
+            <img src="3.jpg" alt="Certificates">
+            <h3>Certificates</h3>
+            <span>View All Certificates </span>
+        </a>
+
+        <a href="invitations.html" class="work-card">
+            <img src="4.jpg" alt="Invitation Cards">
+            <h3>Invitation Cards</h3>
+            <span>View All Invitations </span>
+        </a>
+
+        <a href="logos.html" class="work-card">
+            <img src="5.jpg" alt="Logo Designs">
+            <h3>Logo Designs</h3>
+            <span>View All Logos </span>
+        </a>
+
+
+        <a href="shirts.html" class="work-card">
+            <img src="7.jpg" alt="T-Shirt Designs">
+            <h3>T-Shirt Designs</h3>
+            <span>View All Designs </span>
+        </a>
+
+        <a href="videos.html" class="work-card">
+            <img src="8.jpg" alt="Video Editing">
+            <h3>Video Editing</h3>
+            <span>Watch Videos </span>
+        </a>
+
+    </div>
+
+
+
+</section>
+
+   
+<section class="contact skill-box" id="contact">
+
+    <h2 class="hero fs-2 title">Contact Me</h2>
+    <p class = " title">Have a project in mind? Let's work together!</p>
+
+    <div class="contact-info">
+
+        <p>📧 Email: sidraqayyum35@gmail.com</p>
+
+        <p>📱 WhatsApp: +92 324 2751636</p>
+
+        <p>📍 Location: Rahim Yar Khan, Pakistan</p>
+
+        <p>📸 Instagram: @itz_sid53</p>
+
+    </div>
+
+    <a href="https://wa.me/923242751636"
+       class="contact-btn">
+       Contact Me on WhatsApp
+    </a>
+
+</section>
+
+ <footer class="video-footer">
+
+        © 2026 Sidra Qayyum | Portfolio
+
+    </footer>
+
+
+
+
+
+
+  </body>
+  <script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+document.querySelectorAll(".reveal").forEach(el => {
+    observer.observe(el);
+});
+</script>
+  
+  </html>
+  
+ 
