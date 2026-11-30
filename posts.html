@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Post Gallery</title>
+    <style>
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #DCE7F1;
+}
+
+
+
+.post-gallery {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.post-gallery h1 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.post-gallery p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.post-card {
+    width: fit-content;
+    overflow: hidden;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.post-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    transition: 0.4s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-card:hover img {
+    transform: scale(1.05);
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 25px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+
+.hero {
+    background: linear-gradient(
+        90deg,
+        #1E3A56,
+        #345B7D,
+        #24496B,
+        #527797,
+        #18344F
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.title{
+   font-family: 'Poppins', sans-serif;
+font-weight: 800;
+
+letter-spacing: -1px;
+}
+.class1{
+  width: fit-content;
+  height: 360px;
+}
+
+.class2{
+  width: fit-content;
+  height: 450px;
+}
+
+ .video-footer {
+        text-align: center;
+        padding: 25px;
+        background: #294B68;
+        color: white;
+        font-size: 14px;
+    }
+
+
+/* Tablet */
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .post-card img {
+        height: 220px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .post-card img {
+        height: 160px;
+    }
+
+    .post-gallery h1 {
+        font-size: 25px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <section class="post-gallery">
+
+        <h1 class="hero title">My Social Media Posts</h1>
+        <p>Explore my creative designs and social media artwork.</p>
+
+        <div class="gallery">
+
+
+           
+
+            <div class="post-card">
+                <img src="post3.png" alt="Post Design 3">
+            </div>
+
+            <div class="post-card">
+                <img src="post4.png" alt="Post Design 4">
+            </div>
+
+             <div class="post-card">
+                <img src="post2.png" alt="Post Design 2">
+            </div>
+
+            
+
+            <div class="post-card">
+                <img src="post7.png" alt="Post Design 7">
+            </div>
+
+            <div class="post-card">
+                <img src="post8.png" alt="Post Design 8">
+            </div>
+
+             <div class="post-card">
+                <img src="post9.png" alt="Post Design 8">
+            </div>
+
+
+
+            <div class="post-card">
+                <img src="post1.jpeg" alt="Post Design 1">
+            </div>
+
+           
+
+            <div class="post-card class2">
+                <img src="post5.png" alt="Post Design 5">
+            </div>
+
+             <div class="post-card class1" >
+                <img src="post10.png" alt="Post Design 8">
+            </div>
+
+            <div class="post-card">
+                <img src="post6.png" alt="Post Design 6">
+            </div>
+
+        </div>
+
+        <a href="index.html" class="back-btn"> Back to Home</a>
+
+    </section>
+
+     <footer class="video-footer">
+
+        © 2026 Sidra Qayyum | Social media posts Portfolio
+
+    </footer>
+</body>
+</html>
