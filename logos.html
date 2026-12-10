@@ -1,260 +1,153 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Invitation Gallery</title>
-    <style>
-        
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo Designs | Sidra Qayyum</title>
+<meta name="description" content="Logo designs by Sidra Qayyum, graphic designer and video editor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18344F;--navy:#294B68;--mid:#527797;--soft:#B5C9DC;--bg:#DCE7F1;--text:#44586B;--display:'Syne',sans-serif;--body:'Poppins',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.7;display:flex;flex-direction:column;min-height:100vh}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{width:min(1100px,90%);margin-inline:auto}
+
+/* Top bar */
+.nav{position:sticky;top:0;z-index:50;background:rgba(220,231,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(41,75,104,.12);animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:10px 22px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:2px solid var(--navy);color:var(--navy);transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.btn-fill{background:var(--navy);color:#fff}
+.btn-fill:hover{background:var(--ink);border-color:var(--ink)}
+
+/* Intro */
+.intro{padding:70px 0 40px;text-align:center}
+.intro h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,64px);line-height:1.1;letter-spacing:-.5px;color:var(--ink);background:linear-gradient(90deg,var(--ink),#527797,var(--ink));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rise .9s cubic-bezier(.2,.7,.2,1) both,shimmer 7s linear infinite}
+.intro p{max-width:56ch;margin:14px auto 0;animation:rise .9s cubic-bezier(.2,.7,.2,1) .2s both}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding-bottom:70px}
+.card{display:block;width:100%;padding:0;text-align:left;font:inherit;cursor:pointer;background:#fff;border:0;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(24,52,79,.1);opacity:0;transform:translateY(28px) scale(.96);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.card.show{opacity:1;transform:none}
+.card.done{transition:transform .3s ease,box-shadow .3s ease}
+.card.done:hover{transform:translateY(-8px);box-shadow:0 16px 34px rgba(24,52,79,.2)}
+.thumb{position:relative;display:block;background:#F1F6FB;padding:14px}
+.thumb img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;transition:transform .6s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.thumb::after{content:"View logo";position:absolute;inset:0;display:grid;place-items:center;background:rgba(24,52,79,.55);color:#fff;font-weight:600;font-size:15px;opacity:0;transition:opacity .3s}
+.card:hover .thumb::after,.card:focus-visible .thumb::after{opacity:1}
+.cap{display:block;padding:14px 18px 16px;font-weight:600;color:var(--ink);font-size:16px}
+
+.back{text-align:center;padding-bottom:70px}
+
+footer{margin-top:auto;text-align:center;padding:26px;background:var(--ink);color:var(--soft);font-size:14px}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(10,24,38,.92);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-width:min(92vw,1100px);max-height:80vh;object-fit:contain;border-radius:8px;background:#fff;transform:scale(.94);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.lb.open img{transform:none}
+.lb-info{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--soft);font-size:14px}
+.lb button{position:absolute;display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer;transition:background .25s,transform .25s}
+.lb button:hover{background:rgba(255,255,255,.3);transform:scale(1.08)}
+.lb-close{top:18px;right:18px}
+.lb-prev{left:18px;top:50%;margin-top:-23px}
+.lb-next{right:18px;top:50%;margin-top:-23px}
+
+@keyframes rise{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+@keyframes navIn{from{translate:0 -100%}to{translate:0 0}}
+@keyframes shimmer{to{background-position:200% center}}
+
+@media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr);gap:18px}}
+@media (max-width:560px){
+  .intro{padding:48px 0 28px}
+  .gallery{grid-template-columns:1fr;padding-bottom:50px}
+  .lb-prev{left:8px}.lb-next{right:8px}
+  .lb button{width:40px;height:40px}
 }
-
-body {
-    font-family: Arial, sans-serif;
-    background: #DCE7F1;
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .card{opacity:1;transform:none}
 }
-
-.invitation-section {
-    width: 90%;
-    margin: 40px auto;
-    text-align: center;
-}
-
-.invitation-section h1 {
-    font-size: 35px;
-    color: #222;
-    margin-bottom: 10px;
-}
-
-.invitation-section p {
-    color: #666;
-    margin-bottom: 30px;
-}
-
-.invitation-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.invitation-card {
-    background: white;
-    padding: 12px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
-    transition: 0.3s;
-}
-
-.invitation-card:hover {
-    transform: translateY(-6px);
-}
-
-.invitation-card img {
-    width: 100%;
-    height: 280px;
-    object-fit: contain;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.invitation-card h3 {
-    margin-top: 12px;
-    color: #333;
-}
-
-/* Popup */
-
-.invitation-popup {
-    display: none;
-    position: fixed;
-    z-index: 9999;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,0.9);
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
-}
-
-.invitation-popup img {
-    max-width: 90%;
-    max-height: 85vh;
-    object-fit: contain;
-}
-
-.close {
-    position: absolute;
-    top: 20px;
-    right: 35px;
-    color: white;
-    font-size: 45px;
-    cursor: pointer;
-}
-
-/* Back Button */
-
-.back-btn {
-    display: inline-block;
-    margin-top: 35px;
-    padding: 12px 25px;
-    background: #222;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-}
-
-.hero {
-    background: linear-gradient(
-        90deg,
-        #1E3A56,
-        #345B7D,
-        #24496B,
-        #527797,
-        #18344F
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.title{
-   font-family: 'Poppins', sans-serif;
-font-weight: 800;
-
-letter-spacing: -1px;
-}
-
- .video-footer {
-        text-align: center;
-        padding: 25px;
-        background: #294B68;
-        color: white;
-        font-size: 14px;
-    }
-
-/* Tablet */
-
-@media (max-width: 768px) {
-    .invitation-gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Mobile */
-
-@media (max-width: 480px) {
-    .invitation-gallery {
-        grid-template-columns: repeat(1, 1fr);
-    }
-
-    .invitation-section h1 {
-        font-size: 26px;
-    }
-
-    .invitation-card img {
-        height: 250px;
-    }
-}
-
-    </style>
+</style>
 </head>
 <body>
 
-<section class="invitation-section">
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">Sidra Qayyum</a>
+    <a href="index.html" class="btn">Back to home</a>
+  </div>
+</header>
 
-    <h1 class="hero title">My Logo Designs</h1>
-<p>Explore my creative, unique, and professional logo designs.</p>
+<main>
+  <section class="intro wrap">
+    <h1>My logo designs</h1>
+    <p>Creative, unique and professional logo designs. Select a logo to view it in full size.</p>
+  </section>
 
-    <div class="invitation-gallery">
+  <section class="wrap gallery" aria-label="Logo designs">
+    <button class="card" type="button" data-title="Logo 1"><span class="thumb"><img src="l1.png" alt="Logo design 1" loading="lazy"></span><span class="cap">Logo 1</span></button>
+    <button class="card" type="button" data-title="Logo 2"><span class="thumb"><img src="l5.jpg" alt="Logo design 2" loading="lazy"></span><span class="cap">Logo 2</span></button>
+    <button class="card" type="button" data-title="Logo 3"><span class="thumb"><img src="l2.jpg" alt="Logo design 3" loading="lazy"></span><span class="cap">Logo 3</span></button>
+    <button class="card" type="button" data-title="Logo 4"><span class="thumb"><img src="l3.jpg" alt="Logo design 4" loading="lazy"></span><span class="cap">Logo 4</span></button>
+    <button class="card" type="button" data-title="Logo 5"><span class="thumb"><img src="l4.jpg" alt="Logo design 5" loading="lazy"></span><span class="cap">Logo 5</span></button>
+    <button class="card" type="button" data-title="Logo 6"><span class="thumb"><img src="l6.jpg" alt="Logo design 6" loading="lazy"></span><span class="cap">Logo 6</span></button>
+  </section>
 
-        <div class="invitation-card">
-            <img src="l1.png"
-                 alt="Invitation Design 1"
-                 onclick="openInvitation(this)">
-            
-        </div>
+  <div class="back"><a href="index.html" class="btn btn-fill">Back to home</a></div>
+</main>
 
-         <div class="invitation-card">
-            <img src="l5.jpg"
-                 alt="Invitation Design 5"
-                 onclick="openInvitation(this)">
-            
-        </div>
+<footer>© 2026 Sidra Qayyum. All rights reserved.</footer>
 
-        <div class="invitation-card">
-            <img src="l2.jpg"
-                 alt="Invitation Design 2"
-                 onclick="openInvitation(this)">
-        
-        </div>
-
-        <div class="invitation-card">
-            <img src="l3.jpg"
-                 alt="Invitation Design 3"
-                 onclick="openInvitation(this)">
-            
-        </div>
-
-        <div class="invitation-card">
-            <img src="l4.jpg"
-                 alt="Invitation Design 4"
-                 onclick="openInvitation(this)">
-           
-        </div>
-
-       
-
-        <div class="invitation-card">
-            <img src="l6.jpg"
-                 alt="Invitation Design 6"
-                 onclick="openInvitation(this)">
-            
-        </div>
-
-    </div>
-
-    <a href="index.html" class="back-btn">
-         Back to Home
-    </a>
-
-</section>
-
-<!-- Image Popup -->
-
-<div class="invitation-popup" id="invitationPopup"
-     onclick="closeInvitation()">
-
-    <span class="close">&times;</span>
-
-    <img id="popupImage" src="" alt="Full Invitation">
-
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Logo viewer">
+  <button class="lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="lb-prev" type="button" aria-label="Previous logo">&#8249;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-next" type="button" aria-label="Next logo">&#8250;</button>
+  <div class="lb-info" id="lbInfo"></div>
 </div>
 
- <footer class="video-footer">
-
-        © 2026 Sidra Qayyum | logos design Portfolio
-
-    </footer>
-
 <script>
+const cards = [...document.querySelectorAll(".card")];
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbInfo = document.getElementById("lbInfo");
+let current = 0, opener = null;
 
-function openInvitation(img) {
-    document.getElementById("invitationPopup").style.display = "flex";
-    document.getElementById("popupImage").src = img.src;
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("show"); io.unobserve(e.target);
+  setTimeout(() => { e.target.classList.add("done"); e.target.style.transitionDelay = "0s"; }, 1800);
+}), { threshold: 0.15 });
+cards.forEach((c, i) => { c.style.transitionDelay = (i % 3) * 0.12 + "s"; io.observe(c); });
+
+function show(i) {
+  current = (i + cards.length) % cards.length;
+  const img = cards[current].querySelector("img");
+  lbImg.src = img.src; lbImg.alt = img.alt;
+  lbInfo.textContent = cards[current].dataset.title + "  (" + (current + 1) + " of " + cards.length + ")";
 }
+function openLb(i, from) { opener = from; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb-close").focus(); }
+function closeLb() { lb.classList.remove("open"); document.body.style.overflow = ""; if (opener) opener.focus(); }
 
-function closeInvitation() {
-    document.getElementById("invitationPopup").style.display = "none";
-}
-
+cards.forEach((c, i) => c.addEventListener("click", () => openLb(i, c)));
+lb.querySelector(".lb-close").addEventListener("click", closeLb);
+lb.querySelector(".lb-prev").addEventListener("click", () => show(current - 1));
+lb.querySelector(".lb-next").addEventListener("click", () => show(current + 1));
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") show(current - 1);
+  if (e.key === "ArrowRight") show(current + 1);
+});
 </script>
-
 </body>
 </html>
+

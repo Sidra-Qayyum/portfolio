@@ -1,394 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Editing | Sidra Qayyum</title>
+<meta name="description" content="Video editing portfolio of Sidra Qayyum: social media reels, promotional and commercial videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18344F;--navy:#294B68;--mid:#527797;--soft:#B5C9DC;--bg:#DCE7F1;--text:#44586B;--display:'Syne',sans-serif;--body:'Poppins',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.7;display:flex;flex-direction:column;min-height:100vh}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{width:min(1100px,90%);margin-inline:auto}
 
-    <title>My Video Editing Portfolio</title>
+/* Top bar */
+.nav{position:sticky;top:0;z-index:50;background:rgba(220,231,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(41,75,104,.12);animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:10px 22px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:2px solid var(--navy);color:var(--navy);transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.btn-fill{background:var(--navy);color:#fff}
+.btn-fill:hover{background:var(--ink);border-color:var(--ink)}
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+/* Intro */
+.intro{padding:70px 0 40px;text-align:center}
+.intro h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,64px);line-height:1.1;letter-spacing:-.5px;color:var(--ink);background:linear-gradient(90deg,var(--ink),#527797,var(--ink));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rise .9s cubic-bezier(.2,.7,.2,1) both,shimmer 7s linear infinite}
+.intro p{max-width:56ch;margin:14px auto 0;animation:rise .9s cubic-bezier(.2,.7,.2,1) .2s both}
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet">
-
-    <style>
-
-    * {
-        box-sizing: border-box;
-    }
-
-    body {
-        margin: 0;
-        background: #DCE7F1;
-        font-family: 'Poppins', sans-serif;
-        overflow-x: hidden;
-    }
-
-    /* HEADER */
-
-    .video-header {
-        text-align: center;
-        padding: 70px 20px 40px;
-    }
-
-    .video-header h1 {
-        font-size: clamp(35px, 6vw, 65px);
-        font-weight: 800;
-        color: #294B68;
-        margin-bottom: 15px;
-    }
-
-    .video-header p {
-        color: #52677B;
-        font-size: 16px;
-        max-width: 650px;
-        margin: auto;
-        line-height: 1.8;
-    }
-
-    .header-line {
-        width: 80px;
-        height: 4px;
-        background: #527797;
-        border-radius: 10px;
-        margin: 20px auto;
-    }
-
-    /* VIDEO SECTION */
-
-    .video-section {
-        width: 85%;
-        max-width: 1200px;
-        margin: 30px auto 80px;
-    }
-
-   
-/* VIDEO GRID */
-
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
-}
-
-/* VIDEO CARD */
-
-.video-card {
-    background: linear-gradient(145deg, #F1F6FB, #D2E0ED);
-    border: 1px solid #B5C9DC;
-    border-radius: 18px;
-    padding: 15px;
-    box-shadow: 0 8px 25px rgba(24, 52, 79, 0.10);
-    transition: 0.4s ease;
-    overflow: hidden;
-}
-
-.video-card:hover {
-    transform: translateY(-8px);
-}
-
-/* VERTICAL VIDEO */
-
-.video-card video {
-    width: 100%;
-    aspect-ratio: 9 / 16;
-    height: auto;
-    display: block;
-    object-fit: contain;
-    background: #18344F;
-    border-radius: 12px;
-}
-
-/* TABLET */
-
-@media (max-width: 992px) {
-    .video-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 576px) {
-    .video-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    .video-card {
-        padding: 8px;
-    }
-
-    .video-info h3 {
-        font-size: 14px;
-    }
-
-    .video-info p {
-        font-size: 11px;
-    }
-}
-
-  
-    /* VIDEO */
-
-    .video-card video {
-        width: 100%;
-       
-        display: block;
-        object-fit: cover;
-        border-radius: 12px;
-        background: #18344F;
-    }
-
-    /* VIDEO INFORMATION */
-
-    .video-info {
-        padding: 15px 5px 5px;
-    }
-
-    .video-info h3 {
-        font-size: 20px;
-        color: #18344F;
-        font-weight: 700;
-        margin-bottom: 8px;
-    }
-
-    .video-info p {
-        font-size: 14px;
-        color: #52677B;
-        line-height: 1.7;
-        margin-bottom: 12px;
-    }
-
-    .video-tag {
-        display: inline-block;
-        padding: 7px 13px;
-        background: #DCE7F1;
-        color: #294B68;
-        border: 1px solid #B5C9DC;
-        border-radius: 7px;
-        font-size: 12px;
-        font-weight: 600;
-    }
-
-    /* BACK BUTTON */
-
-    .back-btn {
-        display: inline-block;
-        padding: 12px 25px;
-        background: #294B68;
-        color: white;
-        text-decoration: none;
-        border-radius: 8px;
-        margin-top: 30px;
-        transition: 0.3s;
-    }
-
-    .back-btn:hover {
-        background: #18344F;
-        color: white;
-        transform: translateY(-3px);
-    }
-
-    /* FOOTER */
-
-    .video-footer {
-        text-align: center;
-        padding: 25px;
-        background: #294B68;
-        color: white;
-        font-size: 14px;
-    }
-
-    /* TABLET */
-
-    @media (max-width: 768px) {
-
-        .video-section {
-            width: 92%;
-        }
-
-        .video-grid {
-            gap: 18px;
-        }
-
-        .video-info h3 {
-            font-size: 17px;
-        }
-
-        .video-info p {
-            font-size: 13px;
-        }
-
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 576px) {
-
-        .video-header {
-            padding: 50px 15px 25px;
-        }
-
-        .video-header p {
-            font-size: 13px;
-        }
-
-        .video-section {
-            width: 90%;
-            margin-top: 15px;
-        }
-
-        .video-grid {
-            grid-template-columns: 1fr;
-            gap: 22px;
-        }
-
-        .video-card {
-            padding: 12px;
-        }
-
-        .video-info h3 {
-            font-size: 18px;
-        }
-
-        .video-info p {
-            font-size: 13px;
-        }
-
-    }
-
-    </style>
+/* Videos */
+.section-title{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.4vw,32px);color:var(--ink);margin-bottom:6px}
+.section-sub{margin-bottom:26px;max-width:60ch}
+.block{padding-bottom:60px}
+.panel{background:linear-gradient(145deg,#F1F6FB,#D2E0ED);border:1px solid var(--soft);border-radius:18px;padding:16px;box-shadow:0 8px 25px rgba(24,52,79,.1)}
+.yt-frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--ink)}
+.yt-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-empty{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;color:var(--soft);font-size:14px;font-weight:500}
+.yt-empty svg{width:64px;height:64px}
+.vcard.wide{grid-column:1/-1}
+.vcard.wide .yt-frame{aspect-ratio:16/9}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.vcard{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.vcard.show{opacity:1;transform:none}
+.vcard.done{transition:transform .3s ease,box-shadow .3s ease}
+.vcard.done:hover{transform:translateY(-8px);box-shadow:0 16px 34px rgba(24,52,79,.2)}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:var(--ink);border-radius:12px}
+.vcard h3{padding:14px 4px 2px;font-size:17px;font-weight:600;color:var(--ink)}
+.back{text-align:center;padding:50px 0 70px}
+footer{margin-top:auto;text-align:center;padding:26px;background:var(--ink);color:var(--soft);font-size:14px}
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+@keyframes navIn{from{translate:0 -100%}to{translate:0 0}}
+@keyframes shimmer{to{background-position:200% center}}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (max-width:560px){.intro{padding:48px 0 28px}.grid{grid-template-columns:1fr}.panel{padding:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.vcard{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
 
-    <!-- HEADER -->
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">Sidra Qayyum</a>
+    <a href="index.html" class="btn">Back to home</a>
+  </div>
+</header>
 
-    <header class="video-header">
+<main>
+  <section class="intro wrap">
+    <h1>My video editing</h1>
+    <p>Creative video editing projects, from engaging social media reels to cinematic edits. I turn ideas into visual stories.</p>
+  </section>
 
-        <h1>My Video Editing</h1>
-
-        <div class="header-line"></div>
-
-        <p>
-            Explore my creative video editing projects.
-            From engaging social media reels to cinematic edits,
-            I transform ideas into visual stories.
-        </p>
-
-       
-
-    </header>
-
-
-    <!-- VIDEO GALLERY -->
-
-    <section class="video-section">
-
-        <div class="video-grid">
-
-            <!-- VIDEO 1 -->
-
-            <div class="video-card">
-
-                <video controls preload="metadata" playsinline>
-                    <source src="smr.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <div class="video-info">
-
-                    <h3>Social Media Reel</h3>
-
-                </div>
-
-            </div>
+  <section class="wrap block" aria-label="Video projects">
+    <h2 class="section-title">Video projects</h2>
+    <p class="section-sub">Press play on any video to watch it. Only one plays at a time.</p>
+    <div class="grid">
+      <article class="panel vcard"><video controls preload="metadata" playsinline><source src="smr.mp4" type="video/mp4">Your browser does not support video.</video><h3>Social media reel</h3></article>
+      <article class="panel vcard"><video controls preload="metadata" playsinline><source src="pr.mp4" type="video/mp4">Your browser does not support video.</video><h3>Promotional video</h3></article>
+      <article class="panel vcard"><video controls preload="metadata" playsinline><source src="cm.mp4" type="video/mp4">Your browser does not support video.</video><h3>Commercial video 1</h3></article>
+      <article class="panel vcard"><video controls preload="metadata" playsinline><source src="ccm.mp4" type="video/mp4">Your browser does not support video.</video><h3>Commercial video 2</h3></article>
+      <article class="panel vcard"><video controls preload="metadata" playsinline><source src="yt.mp4" type="video/mp4">Your browser does not support video.</video><h3>Youtube Short</h3></article>
 
 
-            <!-- VIDEO 2 -->
+  <div class="back"><a href="index.html" class="btn btn-fill">Back to home</a></div>
+</main>
 
-            <div class="video-card">
+<footer>© 2026 Sidra Qayyum. All rights reserved.</footer>
 
-                <video controls preload="metadata" playsinline>
-                    <source src="pr.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
+<script>
+/* YOUTUBE: paste your video ID here.
+   Example: for https://www.youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ
+   For a Short (youtube.com/shorts/ID) use the ID and keep YT_LANDSCAPE false.
+   For a normal wide video, set YT_LANDSCAPE to true so the card is wide. */
+const YT_ID = "YOUR_VIDEO_ID";
+const YT_LANDSCAPE = false;
 
-                <div class="video-info">
+if (YT_ID && YT_ID !== "YOUR_VIDEO_ID") {
+  document.getElementById("ytFrame").innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(YT_ID) +
+    '?rel=0" title="Video by Sidra Qayyum on YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+  if (YT_LANDSCAPE) document.getElementById("ytCard").classList.add("wide");
+}
 
-                    <h3>Promotional Video</h3>
+const vids = [...document.querySelectorAll(".vcard video")];
+vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => { if (o !== v) o.pause(); })));
 
-                   
-
-                </div>
-
-            </div>
-
-
-            <!-- VIDEO 3 -->
-
-            <div class="video-card">
-
-                <video controls preload="metadata" playsinline>
-                    <source src="cm.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <div class="video-info">
-
-                    <h3>commertial video</h3>
-
-                    
-
-                </div>
-
-            </div>
-
-
-            <!-- VIDEO 4 -->
-
-            <div class="video-card">
-
-                <video controls preload="metadata" playsinline>
-                    <source src="ccm.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <div class="video-info">
-
-                    <h3>commertial video</h3>
-
-                   
-
-                </div>
-
-            </div>
-
-
-            <!-- VIDEO 5 -->
-
-        
-
-        </div>
-<center>
-         <a href="index.html" class="back-btn ">
-             Back to Home
-        </a>
-</center>
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <footer class="video-footer">
-
-        © 2026 Sidra Qayyum | Video Editing Portfolio
-
-    </footer>
-
+const cards = [...document.querySelectorAll(".vcard")];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("show"); io.unobserve(e.target);
+  setTimeout(() => { e.target.classList.add("done"); e.target.style.transitionDelay = "0s"; }, 1800);
+}), { threshold: 0.15 });
+cards.forEach((c, i) => { c.style.transitionDelay = (i % 3) * 0.12 + "s"; io.observe(c); });
+</script>
 </body>
 </html>
+
