@@ -1,1288 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sidra qayyum</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-          crossorigin="anonymous">
-		  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
-		  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidra Qayyum | Graphic Designer &amp; Video Editor</title>
+<meta name="description" content="Portfolio of Sidra Qayyum: graphic design, social media posts, logos, invitations, T-shirt designs and video editing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 <style>
-
-
-/* =========================================
-   GLOBAL SETTINGS
-========================================= */
-
-* {
-    box-sizing: border-box;
-}
-
-html, body {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
-
-body {
-    background-color: #DCE7F1;
-    font-family: 'Poppins', sans-serif;
-}
-
-/* =========================================
-   HERO SECTION
-========================================= */
-
-.hero1 {
-    position: relative;
-    width: 100%;
-    min-height: 650px;
-    overflow: hidden;
-    text-align: center;
-    padding: 1px 5%;
-}
-
-.logo-text {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(38px, 9vw, 120px);
-    font-weight: 900;
-    letter-spacing: clamp(1px, 1vw, 8px);
-    color: white;
-}
-
-.hero {
-    background: linear-gradient(
-        90deg,
-        #1E3A56,
-        #345B7D,
-        #24496B,
-        #527797,
-        #18344F
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.hero1 .logo-text {
-    margin-top: 15% !important;
-    position: relative;
-    z-index: 2;
-}
-
-.hero-name {
-    position: relative;
-    z-index: 3;
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(25px, 4vw, 45px);
-    font-weight: 900;
-    letter-spacing: 3px;
-    color: #294B68;
-    margin-top: 10px;
-}
-
-.hero-heading {
-    width: 90%;
-    max-width: 800px;
-    margin: 20px auto;
-    font-size: clamp(17px, 3vw, 32px);
-    line-height: 1.5;
-    position: relative;
-    z-index: 3;
-}
-
-.hero-subtitle {
-    width: 90%;
-    max-width: 800px;
-    margin: 15px auto;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 500;
-    font-size: clamp(10px, 1.5vw, 18px);
-    letter-spacing: 0;
-    position: relative;
-    z-index: 3;
-}
-
-/* DESKTOP PICTURE */
-
-.my-pic {
-    position: fixed;
-    bottom: 0;
-    left: 90%;
-    transform: translate(-50%, 100%);
-    width: clamp(180px, 35vw, 450px);
-    max-width: 100%;
-    max-height: 85vh;
-    height: auto;
-    object-fit: contain;
-    object-position: bottom;
-    z-index: 10;
-    animation: pictureMove 2s ease-in-out forwards;
-}
-
-@keyframes pictureMove {
-    0% {
-        transform: translate(-50%, 100%);
-        opacity: 0;
-    }
-
-    100% {
-        transform: translate(-50%, 0);
-        opacity: 1;
-    }
-}
-
-/* =========================================
-   REVEAL ANIMATION
-========================================= */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(70px);
-    transition: opacity 1s ease, transform 1s ease;
-}
-
-.reveal.show {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.dela1 {
-    transition-delay: 0.2s;
-}
-
-.dela2 {
-    transition-delay: 0.4s;
-}
-
-.dela3 {
-    transition-delay: 0.6s;
-}
-
-/* =========================================
-   ABOUT ME
-========================================= */
-
-.about-section {
-    width: 100%;
-    padding: 130px 8% 80px;
-}
-
-.about-title {
-    font-size: clamp(35px, 6vw, 70px);
-    font-weight: 900;
-    letter-spacing: 1px;
-    margin: 0 0 20px 0;
-}
-
-.about-heading {
-    color: #18344F;
-    font-family: 'Poppins', sans-serif;
-    font-size: clamp(20px, 3vw, 32px);
-    font-weight: 700;
-    margin: 0;
-}
-
-.about-description {
-    width: 100%;
-    max-width: 800px;
-    color: #52677B;
-    font-size: clamp(13px, 1.5vw, 17px);
-    font-weight: 400;
-    line-height: 1.9;
-    margin: 20px 0 80px;
-}
-
-.about-divider {
-    width: 80%;
-    max-width: 800px;
-    margin: 30px auto;
-    border: 1px solid #294B68;
-    opacity: 0.5;
-}
-
-/* =========================================
-   EDUCATION SECTION
-========================================= */
-
-.education-section {
-    padding: 100px 10%;
-}
-
-.education-title {
-    text-align: center;
-    font-size: 45px;
-    margin-bottom: 70px;
-    font-weight: 700;
-    color: #18344F;
-}
-
-.education-title span {
-    color: #294B68;
-}
-
-.timeline {
-    position: relative;
-    max-width: 750px;
-    margin: auto;
-}
-
-.timeline::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 3px;
-    height: 100%;
-    background: #294B68;
-}
-
-.timeline-item {
-    position: relative;
-    padding-left: 45px;
-    margin-bottom: 50px;
-}
-
-.timeline-dot {
-    position: absolute;
-    left: -9px;
-    top: 25px;
-    width: 20px;
-    height: 20px;
-    background: #294B68;
-    border-radius: 50%;
-    box-shadow: 0 0 15px #294B68;
-}
-
-.education-card {
-    background: #294B68;
-    padding: 30px;
-    border: 1px solid #292929;
-    border-radius: 15px;
-    transition: 0.4s ease;
-}
-
-.education-card:hover {
-    transform: translateX(10px);
-    border-color: #527797;
-    box-shadow: 0 0 20px #a855f733;
-}
-
-.education-card span {
-    color: #DCE7F1;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.education-card h3 {
-    color: white;
-    font-size: 25px;
-    margin-top: 10px;
-}
-
-.education-card h5 {
-    color: #DCE7F1;
-    margin-top: 8px;
-}
-
-.education-card p {
-    color: #DCE7F1;
-    line-height: 1.7;
-    margin-top: 15px;
-}
-
-/* =========================================
-   SKILLS SECTION
-========================================= */
-
-.skills-section {
-    width: 80%;
-    padding: 90px 5%;
-    background: #DCE7F1;
-    box-sizing: border-box;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 55px;
-}
-
-.sub-title {
-    color: #527797;
-    letter-spacing: 4px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.section-heading h2 {
-    font-size: 42px;
-    color: #18344F;
-    margin: 12px 0;
-}
-
-.section-heading h2 span {
-    background: linear-gradient(90deg, #18344F, #527797);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.section-heading p {
-    color: #52677B;
-}
-
-.skills-wrapper {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    width: 100%;
-}
-
-.skill-box {
-    min-width: 0;
-    background: linear-gradient(145deg, #F1F6FB, #D2E0ED);
-    padding: 30px;
-    border-radius: 20px;
-    border: 1px solid #B5C9DC;
-    box-shadow: 0 8px 25px rgba(24, 52, 79, 0.08);
-    transition: 0.4s;
-}
-
-.skill-box:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 15px 35px rgba(24, 52, 79, 0.16);
-}
-
-.skill-heading {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 30px;
-}
-
-.skill-icon {
-    width: 55px;
-    height: 55px;
-    background: #DCE7F1;
-    border-radius: 15px;
-    display: grid;
-    place-items: center;
-    font-size: 27px;
-    flex-shrink: 0;
-}
-
-.skill-heading h3 {
-    color: #18344F;
-    font-size: 23px;
-    margin: 0;
-}
-
-.skill-heading span {
-    color: #527797;
-    font-size: 13px;
-}
-
-.skill-item {
-    margin-bottom: 25px;
-}
-
-.skill-info {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 10px;
-    color: #24496B;
-    font-size: 14px;
-    font-weight: 600;
-    gap: 8px;
-}
-
-.skill-line {
-    height: 9px;
-    background: #B9CCDD;
-    border-radius: 20px;
-    overflow: hidden;
-}
-
-.progress {
-    height: 100%;
-    border-radius: 20px;
-    background: linear-gradient(90deg, #18344F, #7399BC);
-    animation: fillBar 1.5s ease forwards;
-}
-
-.canva {
-    width: 85%;
-}
-
-.logo {
-    width: 75%;
-}
-
-.capcut {
-    width: 90%;
-}
-
-.filmora {
-    width: 80%;
-}
-
-@keyframes fillBar {
-    from {
-        width: 0;
-    }
-}
-
-.skill-tags,
-.creative-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 25px;
-}
-
-.skill-tags span,
-.creative-tags span {
-    background: #DCE7F1;
-    color: #294B68;
-    padding: 9px 14px;
-    border-radius: 8px;
-    font-size: 13px;
-    border: 1px solid #B5C9DC;
-    transition: 0.3s;
-}
-
-.skill-tags span:hover,
-.creative-tags span:hover {
-    background: #294B68;
-    color: white;
-    transform: scale(1.05);
-}
-
-.creative-box,
-.experience-box {
-    grid-column: auto;
-    min-height: 220px;
-}
-
-.creative-tags {
-    gap: 8px;
-}
-
-.creative-tags span {
-    padding: 9px 12px;
-    font-size: 12px;
-}
-
-.experience-box {
-    background: linear-gradient(145deg, #F1F6FB, #D2E0ED);
-}
-
-.exp-year {
-    font-size: 48px;
-    color: #294B68;
-    margin: 15px 0 0;
-}
-
-.experience-box h4 {
-    color: #345B7D;
-    margin: 0 0 8px;
-}
-
-.experience-box p {
-    color: #527797;
-}
-
-.experience-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.experience-tags span {
-    background: #DCE7F1;
-    color: #294B68;
-    border: 1px solid #B5C9DC;
-    border-radius: 8px;
-    padding: 8px 10px;
-    font-size: 12px;
-}
-
-/* =========================================
-   PROJECTS SECTION
-========================================= */
-
-.title {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 800;
-    letter-spacing: -1px;
-}
-
-.portfolio-section {
-    width: 80%;
-    margin: 50px auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-}
-
-.gallery {
-    width: 65%;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.work-card {
-    text-decoration: none;
-    text-align: center;
-    padding: 15px;
-    border-radius: 12px;
-    background: white;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
-    transition: 0.3s;
-}
-
-.work-card:hover {
-    transform: translateY(-6px);
-}
-
-.work-card img {
-    width: 100%;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.work-card h3 {
-    font-size: 17px;
-    color: #222;
-    margin: 10px 0;
-}
-
-.work-card span {
-    color: #007bff;
-    font-size: 14px;
-}
-
-/* =========================================
-   CONTACT SECTION
-========================================= */
-
-.contact {
-    text-align: center;
-    padding: 50px 20px;
-    border-radius: 15px;
-    margin: 40px auto;
-    width: 80%;
-}
-
-.contact h2 {
-    font-size: 32px;
-    color: #222;
-}
-
-.contact-info {
-    margin: 25px 0;
-    line-height: 2;
-    overflow-wrap: anywhere;
-}
-
-.contact-btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background: #25D366;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
-}
-
-.contact-btn:hover {
-    background: #128C7E;
-}
-
-/* =========================================
-   FOOTER
-========================================= */
-
-.video-footer {
-    text-align: center;
-    padding: 25px;
-    background: #294B68;
-    color: white;
-    font-size: 14px;
-}
-
-/* =========================================
-   TABLET RESPONSIVE
-========================================= */
-
-
-/* =========================================
-   TABLET RESPONSIVE
-========================================= */
-
-@media (max-width: 992px) {
-
-    .hero1 {
-        min-height: 600px;
-    }
-
-    .hero1 .logo-text {
-        margin-top: 18% !important;
-    }
-
-    .my-pic {
-        left: 90%;
-        width: clamp(200px, 45vw, 380px);
-        max-height: 75vh;
-    }
-
-    .about-section {
-        padding: 100px 7% 60px;
-    }
-
-    .skills-section {
-        width: 90%;
-    }
-}
-
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
-
-@media (max-width: 768px) {
-
-    /* HERO */
-
-    .hero1 {
-        position: relative;
-        width: 100%;
-        height: 100vh;
-        height: 100svh;
-        min-height: 550px;
-        padding: 1px 15px;
-        overflow: hidden;
-    }
-
-    .hero1 .logo-text {
-        font-size: clamp(32px, 9vw, 40px);
-        margin-top: 12% !important;
-        letter-spacing: 2px;
-    }
-
-    .hero-name {
-        font-size: 24px;
-        letter-spacing: 2px;
-        margin-top: 5px;
-    }
-
-    .hero-heading {
-        width: 95%;
-        font-size: 16px;
-        line-height: 1.5;
-        margin: 10px auto;
-    }
-
-    .hero-subtitle {
-        width: 100%;
-        font-size: 9px;
-        letter-spacing: 0;
-        margin-top: 8px !important;
-    }
-
-    /* BIG MOBILE PICTURE */
-
-    .my-pic {
-        position: absolute;
-        left: 50%;
-        bottom: 0;
-
-        width: 100vw;
-        max-width: 450px;
-        max-height: 65svh;
-        height: auto;
-
-        object-fit: contain;
-        object-position: bottom;
-
-        transform: translateX(-50%);
-        animation: none;
-        opacity: 1;
-
-        z-index: 2;
-    }
-
-    /* ABOUT */
-
-    .about-section {
-        width: 100%;
-        padding: 45px 6% 30px;
-    }
-
-    .about-title {
-        font-size: 29px;
-        margin-bottom: 10px;
-    }
-
-    .about-heading {
-        font-size: 17px;
-    }
-
-    .about-description {
-        font-size: 12px;
-        line-height: 1.7;
-        margin-top: 10px;
-        margin-bottom: 25px;
-    }
-
-    .about-divider {
-        width: 90%;
-    }
-
-    /* EDUCATION */
-
-    .education-section {
-        padding: 60px 6%;
-    }
-
-    .education-title {
-        font-size: 32px;
-        margin-bottom: 45px;
-    }
-
-    .timeline-item {
-        padding-left: 30px;
-        margin-bottom: 35px;
-    }
-
-    .education-card {
-        padding: 20px;
-    }
-
-    .education-card h3 {
-        font-size: 20px;
-    }
-
-    .education-card h5 {
-        font-size: 14px;
-    }
-
-    .education-card p {
-        font-size: 13px;
-    }
-
-    /* SKILLS */
-
-    .skills-section {
-        width: 100%;
-        padding: 50px 5%;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .skills-wrapper {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .skill-box {
-        padding: 22px;
-    }
-
-    .skill-heading h3 {
-        font-size: 20px;
-    }
-
-    .creative-box,
-    .experience-box {
-        grid-column: auto;
-    }
-
-    /* PROJECTS */
-
-    .portfolio-section {
-        width: 95%;
-        flex-direction: column;
-        margin: 35px auto;
-    }
-
-    .gallery {
-        width: 100%;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-    }
-
-    .work-card {
-        padding: 10px;
-    }
-
-    .work-card img {
-        height: 100px;
-    }
-
-    .work-card h3 {
-        font-size: 14px;
-    }
-
-    .work-card span {
-        font-size: 12px;
-    }
-
-    /* CONTACT */
-
-    .contact {
-        width: 95%;
-        padding: 35px 12px;
-    }
-
-    .contact h2 {
-        font-size: 27px;
-    }
-
-    .contact-info {
-        font-size: 13px;
-    }
-}
-
-/* =========================================
-   SMALL MOBILE
-========================================= */
-
-@media (max-width: 380px) {
-
-    .hero1 {
-        min-height: 480px;
-    }
-
-    .hero1 .logo-text {
-        font-size: 32px;
-    }
-
-    .hero-name {
-        font-size: 21px;
-    }
-
-    .hero-heading {
-        font-size: 14px;
-    }
-
-    .hero-subtitle {
-        font-size: 8px;
-    }
-
-    /* BIGGER PICTURE ON SMALL PHONES */
-
-    .my-pic {
-        width: 100vw;
-        max-width: 400px;
-        max-height: 60svh;
-    }
-
-    .about-title {
-        font-size: 26px;
-    }
-
-    .about-heading {
-        font-size: 16px;
-    }
-
-    .about-description {
-        font-size: 11px;
-    }
-
-    .education-title {
-        font-size: 28px;
-    }
-
-    .skill-box {
-        padding: 17px;
-    }
-
-    .work-card h3 {
-        font-size: 12px;
-    }
+:root{
+  --ink:#18344F; --navy:#294B68; --mid:#527797; --soft:#B5C9DC; --bg:#DCE7F1; --card:#F1F6FB; --text:#44586B;
+  --display:'Syne',sans-serif; --body:'Poppins',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.7}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{width:min(1100px,90%);margin-inline:auto}
+section{padding:90px 0}
+.h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,48px);color:var(--ink);line-height:1.15}
+.lead{max-width:60ch;margin-top:12px}
+
+/* Navigation */
+.nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(220,231,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(41,75,104,.12)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{position:relative;text-decoration:none;font-size:14px;font-weight:500;color:var(--navy)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:background .25s,color .25s,transform .25s;border:2px solid var(--navy);position:relative;overflow:hidden}
+.btn-fill{background:var(--navy);color:#fff}
+.btn-fill:hover{background:var(--ink);border-color:var(--ink)}
+.btn-line{color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.nav .btn{padding:8px 20px;font-size:14px}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden;background:linear-gradient(135deg,#E9F0F7 0%,var(--bg) 55%,#C9DAEA 100%)}
+.hero-text{position:relative;z-index:3;width:min(1100px,90%);margin-inline:auto}
+.hero-text>*{max-width:560px}
+.hero .kicker{font-weight:600;color:var(--mid);font-size:15px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(46px,8vw,104px);line-height:1;color:var(--ink);margin:10px 0 18px;letter-spacing:-1px}
+.hero .tag{font-size:clamp(17px,2vw,22px);color:var(--navy);font-weight:500}
+.roles{margin:14px 0 30px;font-size:14px;color:var(--mid);font-weight:500}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.my-pic{position:absolute;z-index:2;bottom:0;right:5%;width:clamp(260px,38vw,520px);max-height:88vh;height:auto;object-fit:contain;object-position:bottom;animation:picIn 1.4s cubic-bezier(.2,.7,.2,1) .5s both}
+@keyframes picIn{from{opacity:0;translate:0 90px}to{opacity:1;translate:0 0}}
+
+/* About */
+.about p{max-width:62ch;margin-top:18px;font-size:17px}
+
+/* Education */
+.timeline{position:relative;margin-top:50px;max-width:760px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--soft)}
+.t-item{position:relative;padding-left:46px;margin-bottom:26px}
+.t-item::before{content:"";position:absolute;left:0;top:26px;width:16px;height:16px;border-radius:50%;background:var(--navy);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--navy)}
+.edu{background:var(--navy);color:#DCE7F1;padding:26px 28px;border-radius:14px;transition:transform .3s}
+.edu:hover{transform:translateX(6px)}
+.edu .when{font-size:13px;font-weight:600;color:var(--soft)}
+.edu h3{font-family:var(--display);font-size:24px;color:#fff;margin:4px 0 2px}
+.edu h4{font-size:15px;font-weight:500;color:var(--soft)}
+.edu p{margin-top:10px;font-size:14.5px}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px}
+.box{background:var(--card);border:1px solid var(--soft);border-radius:16px;padding:30px}
+.box h3{font-family:var(--display);font-size:22px;color:var(--ink)}
+.box .sub{font-size:13px;color:var(--mid)}
+.bar{margin-top:22px}
+.bar div{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:8px}
+.bar i{display:block;height:8px;border-radius:8px;background:#C4D5E4;overflow:hidden}
+.bar b{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--ink),#7399BC);transition:width 1.4s ease .2s}
+.show .bar b{width:var(--w)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tags span{font-size:13px;padding:7px 13px;border-radius:8px;background:var(--bg);border:1px solid var(--soft);color:var(--navy)}
+.exp-year{font-family:var(--display);font-size:56px;color:var(--navy);line-height:1;margin-top:18px}
+
+/* Projects */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.work{display:block;text-decoration:none;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(24,52,79,.1);transition:transform .3s,box-shadow .3s}
+.work:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(24,52,79,.18)}
+.work img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
+.work div{padding:18px 20px 20px}
+.work h3{font-size:18px;font-weight:600;color:var(--ink)}
+.work span{font-size:14px;color:var(--mid);font-weight:500}
+
+/* Contact */
+.contact-card{background:var(--navy);color:#DCE7F1;border-radius:22px;padding:clamp(30px,6vw,64px);display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.contact-card .h2{color:#fff}
+.contact-card p.lead{color:var(--soft)}
+.details{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:15px}
+.details small{display:block;font-size:12px;color:var(--soft)}
+.details a{text-decoration:none;overflow-wrap:anywhere}
+.details a:hover{text-decoration:underline}
+.contact-card .cta{margin-top:26px}
+.contact-card .btn-fill{background:#25D366;border-color:#25D366;color:#0b2e1a}
+.contact-card .btn-fill:hover{background:#1ebe5a;border-color:#1ebe5a}
+.contact-card .btn-line{color:#fff;border-color:var(--soft)}
+.contact-card .btn-line:hover{background:#fff;color:var(--navy)}
+footer{text-align:center;padding:26px;background:var(--ink);color:var(--soft);font-size:14px}
+
+/* Reveal: one quiet fade for content sections */
+.reveal{opacity:0;transform:translate(var(--tx,0),var(--ty,28px)) scale(var(--s,1));transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.show{opacity:1;transform:none}
+.reveal.done{transition:transform .3s ease,box-shadow .3s ease,opacity .3s}
+.t-item.reveal{--tx:-30px;--ty:0px}
+.work.reveal{--s:.94}
+.contact-card.reveal{--s:.96}
+
+/* Motion */
+@keyframes rise{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@keyframes navIn{from{translate:0 -100%}to{translate:0 0}}
+@keyframes shimmer{to{background-position:200% center}}
+@keyframes drift{to{translate:70px 50px}}
+@keyframes pulse{0%{box-shadow:0 0 0 2px var(--navy),0 0 0 2px rgba(41,75,104,.5)}70%{box-shadow:0 0 0 2px var(--navy),0 0 0 14px rgba(41,75,104,0)}100%{box-shadow:0 0 0 2px var(--navy),0 0 0 2px rgba(41,75,104,0)}}
+.nav{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both;transition:box-shadow .3s}
+.nav.scrolled{box-shadow:0 6px 24px rgba(24,52,79,.12)}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:100%;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav ul a:hover::after,.nav ul a.active::after{transform:scaleX(1)}
+.scroll-bar{position:fixed;top:0;left:0;width:100%;height:3px;z-index:60;background:var(--mid);transform:scaleX(0);transform-origin:left}
+.hero::before,.hero::after{content:"";position:absolute;z-index:0;border-radius:50%;filter:blur(60px);animation:drift 14s ease-in-out infinite alternate}
+.hero::before{width:380px;height:380px;background:#9DBAD5;opacity:.55;top:-80px;left:-100px}
+.hero::after{width:460px;height:460px;background:#7399BC;opacity:.3;bottom:-170px;right:22%;animation-duration:19s;animation-direction:alternate-reverse}
+.hero-text>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-text>:nth-child(1){animation-delay:.2s}
+.hero-text>:nth-child(2){animation-delay:.35s,0s}
+.hero-text>:nth-child(3){animation-delay:.55s}
+.hero-text>:nth-child(4){animation-delay:.7s}
+.hero-text>:nth-child(5){animation-delay:.85s}
+.hero h1{background:linear-gradient(90deg,var(--ink),#527797,var(--ink));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rise .9s cubic-bezier(.2,.7,.2,1) both,shimmer 7s linear infinite}
+.btn:hover{transform:translateY(-3px)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.btn:hover::after{left:140%}
+.timeline::before{transform:scaleY(0);transform-origin:top;transition:transform 1.8s ease}
+.timeline.show::before{transform:none}
+.t-item:first-child::before{animation:pulse 2.4s ease-out infinite}
+.tags span{transition:background .3s,color .3s,transform .3s}
+.tags span:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.bar b{transition:width 1.6s cubic-bezier(.2,.7,.2,1) .3s}
+.box.done:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(24,52,79,.14)}
+.work.done:hover{transform:translateY(-8px);box-shadow:0 16px 34px rgba(24,52,79,.2)}
+.work img{transition:transform .7s ease}
+.work:hover img{transform:scale(1.08)}
+.work div{position:relative;background:#fff}
+.work h3{transition:color .3s}
+.work:hover h3{color:var(--navy)}
+.work span{display:inline-block;transition:transform .3s}
+.work:hover span{transform:translateX(6px)}
+
+/* Tablet */
+@media (max-width:992px){
+  .my-pic{right:2%;width:clamp(240px,44vw,400px)}
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .contact-card{grid-template-columns:1fr}
+}
+
+/* Mobile */
+@media (max-width:768px){
+  section{padding:64px 0}
+  .nav ul{display:none}
+  .hero{align-items:flex-start;text-align:center;padding:100px 0 0;height:100svh;min-height:560px}
+  .hero-text>*{margin-inline:auto}
+  .cta{justify-content:center}
+  .roles{margin-bottom:22px}
+  .my-pic{right:auto;left:50%;transform:translateX(-50%);width:100vw;max-width:420px;max-height:52svh}
+  .skills-grid{grid-template-columns:1fr}
+  .box{padding:24px}
+  .projects{gap:12px}
+  .work div{padding:12px 14px 14px}
+  .work h3{font-size:15px}
+  .work span{font-size:12.5px}
+}
+@media (max-width:380px){
+  .btn{padding:11px 20px;font-size:14px}
+  .my-pic{max-height:46svh}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none!important}
+  .bar b{width:var(--w)}
+  .timeline::before{transform:none}
+  .scroll-bar{display:none}
 }
-
 </style>
 </head>
-
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-            crossorigin="anonymous"></script>
-			
-			
-			
+<div class="scroll-bar" aria-hidden="true"></div>
 
-<!-- HERO SECTION -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#home" class="brand">Sidra Qayyum</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-fill">Contact me</a>
+  </div>
+</header>
 
-
-<!-- HERO SECTION -->
-
-<div class="hero1">
-
-    <h1 class="text-center hero logo-text reveal">
-        PORTFOLIO
-    </h1>
-
-    <h2 class="hero-name reveal">
-        SIDRA QAYYUM
-    </h2>
-
-    <h2 class="text-center reveal hero-heading">
-        Turning ideas into
-        visuals and stories into experiences
-    </h2>
-
-    <h5 class="text-secondary text-center mt-3 reveal hero-subtitle">
-        GRAPHIC DESIGNER | VIDEO EDITOR | CREATIVE ARTIST
-    </h5>
-
-    <img src="1.png" class="my-pic" alt="Sidra Qayyum">
-
-</div>
-
-
-<!-- ABOUT ME SECTION -->
-
-<section class="about-section">
-
-    <h1 class="hero logo-text reveal about-title">
-        ABOUT ME
-    </h1>
-
-    <h2 class="reveal about-heading">
-        I am a Creative Designer
-    </h2>
-
-    <h5 class="text-secondary fw-normal mt-3 reveal about-description">
-        I'm a Graphic Designer and Video Editor passionate about
-        creating unique visual experiences. I enjoy exploring new
-        ideas, experimenting with creative concepts, and transforming
-        ordinary visuals into something extraordinary.
-    </h5>
-
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="kicker">Portfolio</p>
+    <h1>Sidra Qayyum</h1>
+    <p class="tag">Turning ideas into visuals and stories into experiences.</p>
+    <p class="roles">Graphic designer, video editor and creative artist</p>
+    <div class="cta">
+      <a href="#projects" class="btn btn-fill">View my work</a>
+      <a href="#contact" class="btn btn-line">Get in touch</a>
+    </div>
+  </div>
+  <picture>
+    <source media="(max-width: 768px)" srcset="01.png">
+    <img src="1.png" class="my-pic" alt="Portrait of Sidra Qayyum">
+  </picture>
 </section>
 
-<hr class="about-divider">
+<section class="about" id="about">
+  <div class="wrap reveal">
+    <h2 class="h2">Creative designer</h2>
+    <p>I’m a graphic designer and video editor passionate about creating unique visual experiences. I enjoy exploring new ideas, experimenting with creative concepts, and transforming ordinary visuals into something extraordinary.</p>
+  </div>
+</section>
 
-
-<section class="education-section">
-
-    <h1 class="education-title reveal">
-        My <span>Education</span>
-    </h1>
-
+<section id="education">
+  <div class="wrap">
+    <h2 class="h2 reveal">My education</h2>
     <div class="timeline">
-
-      <div class="timeline-item reveal dela1">
-    <div class="timeline-dot"></div>
-
-    <div class="education-card">
-
-        <span >2024 - Present |</span>
-
-        <span class="study-status">
-            Currently Studying
-        </span>
-
-        <h3>Bachelor's Degree</h3>
-
-        <h5>Khwaja Fareed University of Engineering and Information Technology </h5>
-
-        <p>
-            Currently pursuing my graduation in Computer Science and
-            enhancing my knowledge, creativity and
-            professional skills.
-        </p>
-
-    </div>
-</div>
-
-        <div class="timeline-item reveal dela2">
-            <div class="timeline-dot"></div>
-
-            <div class="education-card">
-                <span>2022 - 2024</span>
-                <h3>Intermediate</h3>
-                <h5>Concordia college</h5>
-                <p>
-                    Completed my intermediate education
-                    and developed my interest in creativity
-                    and digital design.
-                </p>
-            </div>
+      <div class="t-item reveal">
+        <div class="edu">
+          <span class="when">2024 to present · Currently studying</span>
+          <h3>Bachelor’s degree</h3>
+          <h4>Khwaja Fareed University of Engineering and Information Technology</h4>
+          <p>Currently pursuing my degree in Computer Science and building my knowledge, creativity and professional skills.</p>
         </div>
-
-
-        <div class="timeline-item reveal dela3">
-            <div class="timeline-dot"></div>
-
-            <div class="education-card">
-                <span>2020 - 2022</span>
-                <h3>Matriculation</h3>
-                <h5>Govt. Girls Cannal H/S School</h5>
-                <p>
-                    Completed my basic education and
-                    started exploring creative skills.
-                </p>
-            </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="edu">
+          <span class="when">2022 to 2024</span>
+          <h3>Intermediate</h3>
+          <h4>Concordia College</h4>
+          <p>Completed my intermediate education and developed my interest in creativity and digital design.</p>
         </div>
-
+      </div>
+      <div class="t-item reveal">
+        <div class="edu">
+          <span class="when">2020 to 2022</span>
+          <h3>Matriculation</h3>
+          <h4>Govt. Girls Cannal H/S School</h4>
+          <p>Completed my basic education and started exploring creative skills.</p>
+        </div>
+      </div>
     </div>
-
+  </div>
 </section>
 
-
-
-<section class="skills-section" id="skills">
-
-    <div class="section-heading">
-        <span class="sub-title">WHAT I CAN DO</span>
-        <h2>My <span>Creative Skills</span></h2>
-        <p>Creativity meets technology to bring ideas to life.</p>
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal">
+      <h2 class="h2">My creative skills</h2>
+      <p class="lead">Creativity meets technology to bring ideas to life.</p>
     </div>
-
-    <div class="skills-wrapper">
-
-        <!-- Graphic Design -->
-        <div class="skill-box">
-            <div class="skill-heading">
-                <div class="skill-icon">🎨</div>
-                <div>
-                    <h3>Graphic Design</h3>
-                    <span>Design & Branding</span>
-                </div>
-            </div>
-
-            <div class="skill-item">
-                <div class="skill-info">
-                    <span>Canva</span>
-                    <span>Creative Design</span>
-                </div>
-                <div class="skill-line">
-                    <div class="progress canva"></div>
-                </div>
-            </div>
-
-            <div class="skill-item">
-                <div class="skill-info">
-                    <span>Logo Design</span>
-                    <span>Brand Identity</span>
-                </div>
-                <div class="skill-line">
-                    <div class="progress logo"></div>
-                </div>
-            </div>
-
-            <div class="skill-tags">
-                <span>Social Media Posts</span>
-                <span>Creative Graphics</span>
-                <span>Typography</span>
-            </div>
-        </div>
-
-        <!-- Video Editing -->
-        <div class="skill-box">
-            <div class="skill-heading">
-                <div class="skill-icon">🎬</div>
-                <div>
-                    <h3>Video Editing</h3>
-                    <span>Editing & Production</span>
-                </div>
-            </div>
-
-            <div class="skill-item">
-                <div class="skill-info">
-                    <span>CapCut</span>
-                    <span>Video Editing</span>
-                </div>
-                <div class="skill-line">
-                    <div class="progress capcut"></div>
-                </div>
-            </div>
-
-            <div class="skill-item">
-                <div class="skill-info">
-                    <span>Filmora</span>
-                    <span>Video Production</span>
-                </div>
-                <div class="skill-line">
-                    <div class="progress filmora"></div>
-                </div>
-            </div>
-
-            <div class="skill-tags">
-                <span>Reels Editing</span>
-                <span>Shorts Editing</span>
-                <span>Transitions</span>
-                <span>Video Effects</span>
-            </div>
-        </div>
-
-        
-<!-- Creative Skills -->
-<div class="skill-box creative-box">
-    <div class="skill-heading">
-        <div class="skill-icon">💡</div>
-        <div>
-            <h3>Creative Skills</h3>
-            <span>My Personal Strengths</span>
-        </div>
+    <div class="skills-grid">
+      <div class="box reveal">
+        <h3>Graphic design</h3>
+        <p class="sub">Design and branding</p>
+        <div class="bar" style="--w:85%"><div><span>Canva</span><span>Creative design</span></div><i><b></b></i></div>
+        <div class="bar" style="--w:75%"><div><span>Logo design</span><span>Brand identity</span></div><i><b></b></i></div>
+        <div class="tags"><span>Social media posts</span><span>Creative graphics</span><span>Typography</span></div>
+      </div>
+      <div class="box reveal">
+        <h3>Video editing</h3>
+        <p class="sub">Editing and production</p>
+        <div class="bar" style="--w:90%"><div><span>CapCut</span><span>Video editing</span></div><i><b></b></i></div>
+        <div class="bar" style="--w:80%"><div><span>Filmora</span><span>Video production</span></div><i><b></b></i></div>
+        <div class="tags"><span>Reels editing</span><span>Shorts editing</span><span>Transitions</span><span>Video effects</span></div>
+      </div>
+      <div class="box reveal">
+        <h3>Creative strengths</h3>
+        <p class="sub">What I bring to every project</p>
+        <div class="tags"><span>Creativity</span><span>Attention to detail</span><span>Visual storytelling</span><span>Creative thinking</span><span>Time management</span></div>
+      </div>
+      <div class="box reveal">
+        <h3>Experience</h3>
+        <p class="sub">Professional journey</p>
+        <p class="exp-year">1+ year</p>
+        <p style="margin-top:6px;font-weight:600;color:var(--navy)">Social media manager</p>
+        <div class="tags"><span>Content management</span><span>Social media</span><span>Content creation</span></div>
+      </div>
     </div>
-
-    <div class="creative-tags">
-        <span>✨ Creativity</span>
-        <span>🎯 Attention to Detail</span>
-        <span>🎥 Visual Storytelling</span>
-        <span>🧠 Creative Thinking</span>
-        <span>⏰ Time Management</span>
-    </div>
-</div>
-
-<!-- Experience -->
-<div class="skill-box experience-box">
-    <div class="skill-heading">
-        <div class="skill-icon">💼</div>
-        <div>
-            <h3>Experience</h3>
-            <span>Professional Journey</span>
-        </div>
-    </div>
-
-    <h2 class="exp-year">01+</h2>
-    <h4>Year of Experience</h4>
-
-    <p>
-        Social Media Manager
-    </p>
-
-    <div class="experience-tags">
-        <span>Content Management</span>
-        <span>Social Media</span>
-        <span>Content Creation</span>
-    </div>
-</div>
-
-
-        
-
-    </div>
+  </div>
 </section>
 
-<h2 class="hero fs-2 title" style="margin-left: 25%;">MY PROJECTS</h2>
-
-<section class="portfolio-section">
-
-
-    <div class="gallery active-gallery" id="posts">
-
-        <a href="posts.html" class="work-card">
-            <img src="2.jpg" alt="Social Media Posts">
-            <h3>Social Media Posts</h3>
-            <span>View All Posts </span>
-        </a>
-
-        <a href="certificates.html" class="work-card">
-            <img src="3.jpg" alt="Certificates">
-            <h3>Certificates</h3>
-            <span>View All Certificates </span>
-        </a>
-
-        <a href="invitations.html" class="work-card">
-            <img src="4.jpg" alt="Invitation Cards">
-            <h3>Invitation Cards</h3>
-            <span>View All Invitations </span>
-        </a>
-
-        <a href="logos.html" class="work-card">
-            <img src="5.jpg" alt="Logo Designs">
-            <h3>Logo Designs</h3>
-            <span>View All Logos </span>
-        </a>
-
-
-        <a href="shirts.html" class="work-card">
-            <img src="7.jpg" alt="T-Shirt Designs">
-            <h3>T-Shirt Designs</h3>
-            <span>View All Designs </span>
-        </a>
-
-        <a href="videos.html" class="work-card">
-            <img src="8.jpg" alt="Video Editing">
-            <h3>Video Editing</h3>
-            <span>Watch Videos </span>
-        </a>
-
+<section id="projects">
+  <div class="wrap">
+    <div class="reveal">
+      <h2 class="h2">My projects</h2>
+      <p class="lead">A selection of my work. Open a category to see everything in it.</p>
     </div>
-
-
-
+    <div class="projects">
+      <a href="posts.html" class="work reveal"><img src="2.jpg" alt="Social media posts" loading="lazy"><div><h3>Social media posts</h3><span>View all posts</span></div></a>
+      <a href="certificates.html" class="work reveal"><img src="3.jpg" alt="Certificates" loading="lazy"><div><h3>Certificates</h3><span>View all certificates</span></div></a>
+      <a href="invitations.html" class="work reveal"><img src="4.jpg" alt="Invitation cards" loading="lazy"><div><h3>Invitation cards</h3><span>View all invitations</span></div></a>
+      <a href="logos.html" class="work reveal"><img src="5.jpg" alt="Logo designs" loading="lazy"><div><h3>Logo designs</h3><span>View all logos</span></div></a>
+      <a href="shirts.html" class="work reveal"><img src="7.jpg" alt="T-shirt designs" loading="lazy"><div><h3>T-shirt designs</h3><span>View all designs</span></div></a>
+      <a href="videos.html" class="work reveal"><img src="8.jpg" alt="Video editing" loading="lazy"><div><h3>Video editing</h3><span>Watch videos</span></div></a>
+    </div>
+  </div>
 </section>
 
-   
-<section class="contact skill-box" id="contact">
-
-    <h2 class="hero fs-2 title">Contact Me</h2>
-    <p class = " title">Have a project in mind? Let's work together!</p>
-
-    <div class="contact-info">
-
-        <p>📧 Email: sidraqayyum35@gmail.com</p>
-
-        <p>📱 WhatsApp: +92 324 2751636</p>
-
-        <p>📍 Location: Rahim Yar Khan, Pakistan</p>
-
-        <p>📸 Instagram: @itz_sid53</p>
-
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div>
+        <h2 class="h2">Let’s work together</h2>
+        <p class="lead">Have a project in mind? Send me a message and I’ll get back to you.</p>
+        <div class="cta">
+          <a href="https://wa.me/923242751636" class="btn btn-fill" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a href="mailto:sidraqayyum35@gmail.com" class="btn btn-line">Send an email</a>
+        </div>
+      </div>
+      <ul class="details">
+        <li><small>Email</small><a href="mailto:sidraqayyum35@gmail.com">sidraqayyum35@gmail.com</a></li>
+        <li><small>WhatsApp</small><a href="https://wa.me/923242751636" target="_blank" rel="noopener">+92 324 2751636</a></li>
+        <li><small>Instagram</small><a href="https://instagram.com/itz_sid53" target="_blank" rel="noopener">@itz_sid53</a></li>
+        <li><small>Location</small>Rahim Yar Khan, Pakistan</li>
+      </ul>
     </div>
-
-    <a href="https://wa.me/923242751636"
-       class="contact-btn">
-       Contact Me on WhatsApp
-    </a>
-
+  </div>
 </section>
+</main>
 
- <footer class="video-footer">
+<footer>© 2026 Sidra Qayyum. All rights reserved.</footer>
 
-        © 2026 Sidra Qayyum | Portfolio
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    el.classList.add("show");
+    io.unobserve(el);
+    setTimeout(() => { el.classList.add("done"); el.style.transitionDelay = "0s"; }, 1900);
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll(".reveal,.timeline").forEach(el => io.observe(el));
+document.querySelectorAll(".skills-grid,.projects,.timeline").forEach(g =>
+  g.querySelectorAll(":scope > .reveal").forEach((el, i) => el.style.transitionDelay = (i * 0.12) + "s"));
 
-    </footer>
+const bar = document.querySelector(".scroll-bar"), nav = document.querySelector(".nav");
+function onScroll() {
+  const h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+  bar.style.transform = "scaleX(" + (max > 0 ? h.scrollTop / max : 0) + ")";
+  nav.classList.toggle("scrolled", h.scrollTop > 10);
+}
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
 
-
-
-
-
-
-  </body>
-  <script>
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        }
-    });
-}, {
-    threshold: 0.2
-});
-
-document.querySelectorAll(".reveal").forEach(el => {
-    observer.observe(el);
-});
+const links = [...document.querySelectorAll(".nav ul a")];
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+}), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("main section[id]").forEach(sec => spy.observe(sec));
 </script>
-  
-  </html>
-  
- 
+</body>
+</html>
